@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    font-family: 'Patrick Hand', cursive;
+    min-height: 100vh;
+    background-image: url("https://i.scdn.co/image/ab67616100005174f80ec63ea7a0ef0fba60957d"); /* Ruta de tu imagen */
+    background-size: cover;           
+    background-position: center;       
+    background-repeat: no-repeat;     
+}
+
+.carta-container {
+    position: relative;
+    width: 555px;
+}
+
+.carta-container img {
+    width: 100%;
+    display: block;
+}
+
+.satisfy-regular {
+    font-family: "Satisfy", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.texto-carta {
+    position: absolute;
+    top: 22%;
+    left: 18%;
+    width: 72%;
+
+
+    font-size: 15px;
+    line-height: 1.4;
+    color: #2b2b2b;
+    text-align: left;
+
+    transform: rotate(2.7deg);
+    /* inclinación */
+    transform-origin: top left;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 380px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #141824;
+  color: #f4f6fb;
+  font-family: system-ui, sans-serif;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+#btnPlay {
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: #5b8cff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.track {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#seek {
+  width: 100%;
+  accent-color: #5b8cff;
+  cursor: pointer;
+}
+
+#tiempo {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  opacity: 0.85;
+}
